@@ -12,6 +12,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 498afb044fa1c9442859f7f4e043723c, type: 3}
   m_Name: GameCollection
   m_EditorClassIdentifier: 
-  cardNames:
-  - Sword
-  - Shield
+  cardsSprites:
+  - {fileID: 1792183327, guid: 66cecebe588e7f242b01539023992311, type: 3}
+  - {fileID: 604223385, guid: 66cecebe588e7f242b01539023992311, type: 3}
